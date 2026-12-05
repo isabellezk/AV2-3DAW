@@ -1,0 +1,161 @@
+/* configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2ef;
+    margin: 0;
+    color: #333;
+}
+
+/* cabeçalho */
+header {
+    background-color: #294c43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* conteúdo principal */
+main {
+    background-color: white;
+    width: 90%;
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+/* títulos */
+h2 {
+    color: #294c43;
+    text-align: center;
+    margin-top: 0;
+}
+
+/* campos do formulário */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* botões */
+input[type="button"],
+input[type="submit"] {
+    background-color: #294c43;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* efeito ao passar o mouse */
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background-color: #3d695d;
+}
+
+/* links */
+a {
+    color: #294c43;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* mensagens do sistema */
+#msg {
+    text-align: center;
+    font-size: 14px;
+    color: #294c43;
+}
+
+/* página inicial */
+.inicio {
+    text-align: center;
+}
+
+/* links com aparência de botão */
+.botao {
+    display: block;
+    background-color: #294c43;
+    color: white;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.botao:hover {
+    background-color: #3d695d;
+    text-decoration: none;
+}
+
+/* menu do cliente */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+}
+
+/* páginas com mais conteúdo */
+.conteudo {
+    max-width: 850px;
+}
+
+/* informações das reservas */
+.reserva {
+    background-color: #f8faf8;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.reserva h3 {
+    color: #294c43;
+    margin-top: 0;
+}
+
+/* botão de cancelamento */
+.cancelar,
+input[type="button"].cancelar {
+    background-color: #a63d40;
+    color: white;
+}
+
+.cancelar:hover,
+input[type="button"].cancelar:hover {
+    background-color: #802d30;
+}
+
+/* botão desabilitado */
+input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* separação dos conteúdos */
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}

@@ -1,14 +1,12 @@
 <?php
-    $host = "127.0.0.1";
+    $servidor = "localhost";
     $usuario = "root";
     $senha = "";
-    $banco = "quarto";
+    $banco = "albergue";
 
-    $con = new mysqli($host, $usuario, $senha, $banco);
+    $con = mysqli_connect($servidor, $usuario, $senha, $banco);
 
-    if ($con->connect_error) {
-        die("Erro na conexão: " . $con->connect_error);
+    if (!$con) {
+        die("Erro na conexão!");
     }
-
-    $con->set_charset("utf8mb4");
 ?>

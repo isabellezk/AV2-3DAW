@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Alterar Quarto</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+    <main>
+        <h2>Alterar Quarto</h2>
+
+        <form action="alterarQuarto.php" method="GET">
+            Digite o ID do quarto: <input type="number" name="id" min="1" required>
+            <br>
+
+            <input type="submit" value="Buscar Quarto">
+        </form>
+        <br>
+
+        <a href="listarQuarto.php">Consultar quartos</a>
+        <br>
+        <a href="gerenciarQuartos.php">Voltar</a>
+    </main>
+
+</body>
+</html>
